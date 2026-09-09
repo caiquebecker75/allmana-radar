@@ -9,13 +9,13 @@ dos eventos corporativos. Produção: 75 LAB.
 
 ```
 index.html                 landing pública com as edições
-ed-06/                     Edição 06 — Festa de fim de ano (email.html + images/)
-ed-07/                     Edição 07 — Da experiência à memória
+ed-06/                     Edição 06: Festa de fim de ano (email.html + images/)
+ed-07/                     Edição 07: Da experiência à memória
 downloads/                 ZIPs (para a ferramenta de disparo) e PDFs (aprovação)
 assets/                    capas e ativos de marca da landing
 ```
 
-Cada `ed-XX/index.html` é o próprio HTML do e-mail, sem alterações — o que abre no
+Cada `ed-XX/index.html` é o próprio HTML do e-mail, sem alterações. O que abre no
 navegador é exatamente o que chega na caixa de entrada.
 
 ## Pacote de disparo
