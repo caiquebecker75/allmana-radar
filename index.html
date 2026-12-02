@@ -39,7 +39,7 @@
 
   .strip{height:26px;background:url('assets/padrao.png') repeat-x center/auto 26px;margin:40px 0 0}
 
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:26px;padding:52px 0 24px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;padding:52px 0 24px}
   .card{background:var(--ink-2);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,border-color .25s ease}
   .card:hover{transform:translateY(-4px);border-color:rgba(255,176,0,.5)}
   .card .thumb{position:relative;aspect-ratio:720/417;background:#000}
@@ -59,6 +59,7 @@
   footer .row{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-end}
   footer a{color:var(--yel);text-decoration:none}
   footer a:hover{text-decoration:underline}
+  @media (max-width:760px){ .grid{grid-template-columns:1fr} }
   @media (max-width:640px){ .hero{padding:52px 0 30px} .grid{padding:36px 0 18px} }
 </style>
 </head>
@@ -83,6 +84,40 @@
 
 <main class="wrap">
   <section class="grid">
+
+    <article class="card">
+      <div class="thumb">
+        <img src="assets/capa-09.jpg" alt="Capa da edição 09. IA nos eventos: o que é realidade e o que é hype">
+      </div>
+      <div class="body">
+        <span class="meta">Edição 09 · Tecnologia</span>
+        <h2>IA nos eventos: o que já é realidade e o que ainda é hype?</h2>
+        <p>Dos bastidores ao palco: onde a inteligência artificial já entrega valor, o que ainda é promessa
+        e as perguntas que vale fazer antes de adotar uma nova tecnologia.</p>
+        <div class="actions">
+          <a class="btn primary" href="ed-09/">Ler a edição</a>
+          <a class="btn" href="downloads/ALLMANA-EMAIL-MARKETING-ED-9.pdf">PDF</a>
+          <a class="btn" href="downloads/ALLMANA-EMAIL-MARKETING-ED-9.zip">ZIP do e-mail</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="thumb">
+        <img src="assets/capa-08.jpg" alt="Capa da edição 08. Reforma Tributária: o novo custo dos eventos">
+      </div>
+      <div class="body">
+        <span class="meta">Edição 08 · Gestão</span>
+        <h2>Reforma Tributária: o novo custo dos eventos</h2>
+        <p>O que já sabemos sobre CBS e IBS, o calendário da transição, a diferença entre preço contratado
+        e custo efetivo e como preparar o planejamento dos eventos de 2027.</p>
+        <div class="actions">
+          <a class="btn primary" href="ed-08/">Ler a edição</a>
+          <a class="btn" href="downloads/ALLMANA-EMAIL-MARKETING-ED-8.pdf">PDF</a>
+          <a class="btn" href="downloads/ALLMANA-EMAIL-MARKETING-ED-8.zip">ZIP do e-mail</a>
+        </div>
+      </div>
+    </article>
 
     <article class="card">
       <div class="thumb">
